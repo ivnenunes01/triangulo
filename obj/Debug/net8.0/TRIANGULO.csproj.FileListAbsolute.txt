@@ -1,0 +1,14 @@
+C:\Users\452231624\Documents\TRIANGULO\bin\Debug\net8.0\TRIANGULO.exe
+C:\Users\452231624\Documents\TRIANGULO\bin\Debug\net8.0\TRIANGULO.deps.json
+C:\Users\452231624\Documents\TRIANGULO\bin\Debug\net8.0\TRIANGULO.runtimeconfig.json
+C:\Users\452231624\Documents\TRIANGULO\bin\Debug\net8.0\TRIANGULO.dll
+C:\Users\452231624\Documents\TRIANGULO\bin\Debug\net8.0\TRIANGULO.pdb
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.AssemblyInfoInputs.cache
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.AssemblyInfo.cs
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.csproj.CoreCompileInputs.cache
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.dll
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\refint\TRIANGULO.dll
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.pdb
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\TRIANGULO.genruntimeconfig.cache
+C:\Users\452231624\Documents\TRIANGULO\obj\Debug\net8.0\ref\TRIANGULO.dll
